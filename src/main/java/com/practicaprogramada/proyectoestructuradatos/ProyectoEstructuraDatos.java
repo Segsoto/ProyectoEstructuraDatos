@@ -11,6 +11,6 @@ package com.practicaprogramada.proyectoestructuradatos;
 public class ProyectoEstructuraDatos {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        System.out.println("Intento");
     }
 }
